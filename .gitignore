@@ -1,0 +1,24 @@
+# Secrets and credentials: never commit these (this repository is public)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json
+service-account*.json
+secrets.*
+.npmrc
+.pypirc
+
+# Local tool settings
+.claude/settings.local.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
